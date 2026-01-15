@@ -26,6 +26,8 @@ Excavate classifies assumptions into five types: empirical, normative, structura
 
 ### Setup
 
+The repo is here - https://github.com/jordanrubin/FUTURE_TOKENS
+
 There are two ways to use Future Tokens:
 
 **Option A: Claude Web UI**
